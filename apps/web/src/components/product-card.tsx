@@ -7,7 +7,7 @@ import { formatPrice } from "@/lib/format";
 
 export function ProductCard({ product }: { product: Product }) {
   return (
-    <article className="group flex h-full flex-col rounded-[12px] border border-line bg-white p-3 transition-[border-color,box-shadow] hover:border-brand/40 hover:shadow-[0_12px_30px_-18px_rgba(47,128,237,0.45)]">
+    <article className="group flex h-full min-w-0 flex-col rounded-[12px] border border-line bg-white p-2.5 transition-[border-color,box-shadow] hover:border-brand/40 hover:shadow-[0_12px_30px_-18px_rgba(47,128,237,0.45)] md:p-3">
       <div className="relative overflow-hidden rounded-[10px] bg-pale">
         <Link href={`/product/${product.slug}`} className="block aspect-square p-3" tabIndex={-1}>
           <Image
@@ -43,8 +43,8 @@ export function ProductCard({ product }: { product: Product }) {
           <Link href={`/product/${product.slug}`}>{product.name}</Link>
         </h3>
 
-        <div className="mt-auto flex items-center justify-between gap-1.5 pt-3">
-          <p className="whitespace-nowrap text-[14px] font-bold leading-5 text-ink md:text-base">
+        <div className="mt-auto flex flex-wrap items-center justify-between gap-x-2 gap-y-1 pt-2.5 md:pt-3">
+          <p className="whitespace-nowrap text-[14px] font-bold leading-5 text-ink sm:text-[15px] md:text-base">
             {formatPrice(product.price)}
           </p>
           <Rating value={product.rating} className="shrink-0" />

@@ -61,6 +61,11 @@
   }
 
   body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  body {
     margin: 0;
     background: #ffffff;
     color: var(--ink);
@@ -104,18 +109,8 @@
     width: 100%;
     max-width: 1320px;
     margin-inline: auto;
-    padding-inline: 16px;
+    padding-inline: clamp(14px, 4vw, 32px);
   }
 
-  @media (min-width: 768px) {
-    .container-page {
-      padding-inline: 24px;
-    }
-  }
 
-  @media (min-width: 1280px) {
-    .container-page {
-      padding-inline: 32px;
-    }
-  }
 }

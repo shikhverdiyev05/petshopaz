@@ -35,7 +35,7 @@ export function Hero() {
   return (
     <section className="container-page">
       <div className="mt-4 overflow-hidden rounded-[16px] bg-pale md:mt-6">
-        <div className="grid items-stretch md:grid-cols-[1.02fr_1fr]">
+        <div className="grid items-stretch md:grid-cols-2">
           <div className="px-5 py-8 sm:px-8 md:py-12 lg:px-12 lg:py-16">
             <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-brand md:text-[11px]">
               Petshop.az · Keyfiyyət zəmanəti
@@ -76,7 +76,7 @@ export function Hero() {
 
 export function CategoryGrid({ categories }: { categories: Category[] }) {
   return (
-    <div className="mt-5 grid grid-cols-2 gap-3 md:mt-6 md:grid-cols-4 md:gap-4">
+    <div className="mt-5 grid grid-cols-1 gap-2.5 min-[380px]:grid-cols-2 md:mt-6 md:gap-4">
       {categories.map((category) => (
         <Link
           key={category.slug}
@@ -97,7 +97,7 @@ export function CategoryGrid({ categories }: { categories: Category[] }) {
 }
 
 export function ProductGrid({ children }: { children: ReactNode }) {
-  return <div className="mt-5 grid grid-cols-2 gap-3 md:mt-6 md:gap-5 lg:grid-cols-4">{children}</div>;
+  return <div className="mt-5 grid grid-cols-2 gap-2.5 md:mt-6 md:gap-5 lg:grid-cols-4">{children}</div>;
 }
 
 export function PromoBanner() {

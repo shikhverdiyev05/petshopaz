@@ -43,10 +43,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         ]}
       />
 
-      <div className="mt-6 grid items-start gap-8 lg:grid-cols-[460px_1fr] lg:gap-12">
+      <div className="mt-6 grid items-start gap-6 lg:grid-cols-2 lg:gap-10">
         <Gallery images={product.images} name={product.name} />
 
-        <div>
+        <div className="min-w-0">
           <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-brand">
             {product.brand}
           </p>
@@ -62,7 +62,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
       <section className="mt-12">
         <h2 className="text-[20px] font-bold tracking-[-0.01em] text-ink md:text-[24px]">Oxşar məhsullar</h2>
-        <div className="mt-5 grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4">
+        <div className="mt-5 grid grid-cols-2 gap-2.5 md:gap-4 lg:grid-cols-4">
           {related.map((item) => (
             <ProductCard key={item.id} product={item} />
           ))}

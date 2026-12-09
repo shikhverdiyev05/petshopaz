@@ -15,5 +15,9 @@
     "dev:api": "npm run dev --workspace @petshop/api",
     "build": "npm run build:shared && npm run build --workspace @petshop/api && npm run build --workspace @petshop/web",
     "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0"
   }
 }

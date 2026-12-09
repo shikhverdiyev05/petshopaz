@@ -18,7 +18,7 @@ const helpLinks = [
 export function SiteFooter() {
   return (
     <footer className="mt-16 bg-deep text-white/70">
-      <div className="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr] lg:gap-8">
+      <div className="container-page grid gap-8 py-10 sm:grid-cols-2 sm:gap-10 lg:grid-cols-4 lg:py-12">
         <div>
           <Logo tone="light" />
           <p className="mt-4 max-w-[260px] text-[13px] leading-6">

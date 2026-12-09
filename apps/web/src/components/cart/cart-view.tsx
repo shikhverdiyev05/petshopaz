@@ -99,8 +99,8 @@ export function CartView() {
         <p className="mt-1.5 text-[13px] text-muted">Sifarişinizi yoxlayın və çatdırılma məlumatlarını daxil edin.</p>
       </div>
 
-      <div className="mt-6 grid items-start gap-6 lg:grid-cols-[1fr_380px] lg:gap-8">
-        <div className="min-w-0 space-y-5">
+      <div className="mt-6 grid items-start gap-6 lg:grid-cols-3 lg:gap-8">
+        <div className="min-w-0 space-y-5 lg:col-span-2">
           <section className="rounded-[12px] border border-line bg-white p-4 md:p-5">
             <h2 className="text-[15px] font-semibold text-ink">
               Səbətiniz <span className="font-normal text-muted">· {items.length} məhsul</span>
@@ -187,8 +187,9 @@ export function CartView() {
           </section>
 
           <form id="checkout-form" onSubmit={handleSubmit} className="rounded-[12px] border border-line bg-white p-4 md:p-5">
-            <div className="flex flex-wrap items-center gap-2">
-              <h2 className="mr-auto text-[15px] font-semibold text-ink">Sifariş məlumatı</h2>
+            <div className="space-y-3 sm:flex sm:flex-wrap sm:items-center sm:gap-2 sm:space-y-0">
+              <h2 className="text-[15px] font-semibold text-ink sm:mr-auto">Sifariş məlumatı</h2>
+              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
               {steps.map((step, index) => (
                 <span
                   key={step}
@@ -208,6 +209,7 @@ export function CartView() {
                   {step}
                 </span>
               ))}
+              </div>
             </div>
 
             <div className="mt-5 space-y-4">
@@ -334,7 +336,7 @@ export function CartView() {
           </form>
         </div>
 
-        <aside className="lg:sticky lg:top-6">
+        <aside className="min-w-0 lg:sticky lg:top-6 lg:col-span-1">
           <div className="rounded-[12px] border border-line bg-white p-4 md:p-5">
             <h2 className="text-[15px] font-semibold text-ink">Sifariş xülasəsi</h2>
 

@@ -81,7 +81,7 @@ export function PurchasePanel({ product }: { product: Product }) {
       ) : null}
 
       <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:items-center">
-        <div className="inline-flex h-11 w-[122px] shrink-0 items-center justify-between rounded-[10px] border border-line px-1.5">
+        <div className="inline-flex h-11 w-32 shrink-0 items-center justify-between rounded-[10px] border border-line px-1.5 sm:w-32">
           <button
             type="button"
             aria-label="Azalt"

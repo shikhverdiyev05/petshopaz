@@ -7,7 +7,7 @@ import { Providers } from "./providers";
 import "./globals.css";
 
 const inter = localFont({
-  src: "../../public/fonts/inter-latin.woff2",
+  src: "../../public/fonts/inter-variable.woff2",
   weight: "100 900",
   display: "swap",
   variable: "--font-inter",

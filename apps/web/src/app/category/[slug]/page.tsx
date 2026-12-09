@@ -48,15 +48,15 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
         <p className="mt-1.5 text-[13px] text-muted">{category.productCount} məhsul</p>
       </div>
 
-      <div className="mt-6 grid items-start gap-6 lg:grid-cols-[252px_1fr] lg:gap-8">
-        <aside className="hidden lg:block">
+      <div className="mt-6 grid items-start gap-6 lg:grid-cols-4 lg:gap-8">
+        <aside className="hidden lg:col-span-1 lg:block">
           <div className="sticky top-6 rounded-[12px] border border-line bg-white p-4">
             <FilterPanel idPrefix="desktop" />
           </div>
         </aside>
 
-        <div className="min-w-0">
-          <div className="flex items-center justify-between gap-3">
+        <div className="min-w-0 lg:col-span-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
             <MobileFilterButton />
             <div className="ml-auto flex items-center gap-2">
               <ViewToggle />
@@ -64,7 +64,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
             </div>
           </div>
 
-          <div className="mt-4 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4">
+          <div className="mt-4 grid grid-cols-2 gap-2.5 md:grid-cols-3 md:gap-4">
             {list.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
