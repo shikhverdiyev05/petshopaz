@@ -1,0 +1,14 @@
+"use client";
+
+// Unstyled Radix UI primitives. Styling comes with the design step.
+import * as DialogPrimitive from "@radix-ui/react-dialog";
+
+export const Dialog = DialogPrimitive.Root;
+export const DialogTrigger = DialogPrimitive.Trigger;
+export const DialogPortal = DialogPrimitive.Portal;
+export const DialogClose = DialogPrimitive.Close;
+export const DialogTitle = DialogPrimitive.Title;
+export const DialogDescription = DialogPrimitive.Description;
+
+export const DialogContent = DialogPrimitive.Content;
+export const DialogOverlay = DialogPrimitive.Overlay;

@@ -1,0 +1,19 @@
+{
+  "name": "petshop-az",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "build:shared": "npm run build --workspace @petshop/shared",
+    "dev:web": "npm run dev --workspace @petshop/web",
+    "dev:api": "npm run dev --workspace @petshop/api",
+    "build": "npm run build:shared && npm run build --workspace @petshop/api && npm run build --workspace @petshop/web",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}
